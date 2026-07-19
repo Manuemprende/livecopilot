@@ -1,0 +1,6 @@
+{
+  "name": "AI Live Commerce Copilot",
+  "description": "Copiloto inteligente para transmisiones de venta en vivo. Genera respuestas cortas, pitches de venta y lee con voz sintética.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
